@@ -1,0 +1,35 @@
+{
+  "sample_outputs": [
+    {
+      "job_id": "job_001",
+      "description": "Senior Full Stack Engineer - San Francisco",
+      "top_candidates": [
+        {
+          "candidate_id": "cand_001",
+          "name": "Sarah Chen",
+          "match_score": 92,
+          "interest_score": 85,
+          "final_score": 89.6,
+          "recommendation": "Strong Recommend"
+        },
+        {
+          "candidate_id": "cand_004",
+          "name": "David Kim",
+          "match_score": 88,
+          "interest_score": 82,
+          "final_score": 85.9,
+          "recommendation": "Strong Recommend"
+        },
+        {
+          "candidate_id": "cand_006",
+          "name": "James Wilson",
+          "match_score": 78,
+          "interest_score": 90,
+          "final_score": 82.7,
+          "recommendation": "Strong Recommend"
+        }
+      ],
+      "summary": "Found 3 highly qualified candidates for Senior Full Stack Engineer role"
+    }
+  ]
+}

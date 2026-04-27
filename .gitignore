@@ -1,10 +1,4 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
-*$py.class
-
-# C extensions
-*.so
+<<<<<<< HEAD
 
 # Distribution / packaging
 .Python
@@ -20,11 +14,10 @@ parts/
 sdist/
 var/
 wheels/
-share/python-wheels/
+<<<<<<< HEAD
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
 
 # PyInstaller
 #   Usually these files are written by a python script from a template
@@ -216,3 +209,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+>>>>>>> 6b09a06 (Initial commit: AI Talent Scouting Agent)

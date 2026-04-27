@@ -1,0 +1,58 @@
+{
+  "jobs": [
+    {
+      "id": "job_001",
+      "title": "Senior Full Stack Engineer",
+      "raw_text": "We are looking for a Senior Full Stack Engineer to join our growing engineering team.\n\nRole: Senior Full Stack Engineer\nLocation: San Francisco, CA (Hybrid)\nExperience: 5+ years\n\nRequired Skills:\n- Python or Java\n- JavaScript/TypeScript\n- React\n- Node.js\n- PostgreSQL\n- REST APIs\n\nNice to Have:\n- AWS or GCP\n- Docker/Kubernetes\n- GraphQL\n- Machine Learning basics\n\nResponsibilities:\n- Design and implement features across our full stack\n- Collaborate with product and design teams\n- Mentor junior engineers\n- Participate in code reviews and architecture discussions\n\nWe're a fast-growing startup working on innovative AI products. Great benefits and equity.",
+      "parsed": {
+        "role_title": "Senior Full Stack Engineer",
+        "seniority": "senior",
+        "required_skills": ["python", "java", "javascript", "typescript", "react", "node.js", "postgresql", "rest"],
+        "nice_to_have_skills": ["aws", "gcp", "docker", "kubernetes", "graphql", "machine learning"],
+        "min_years_experience": 5,
+        "preferred_education": "Bachelor's",
+        "location": "San Francisco",
+        "work_mode": "hybrid",
+        "domain": "Technology",
+        "responsibilities": ["Design and implement features", "Collaborate with product and design", "Mentor junior engineers", "Code reviews and architecture"],
+        "salary_range": "$180k - $250k"
+      }
+    },
+    {
+      "id": "job_002",
+      "title": "Machine Learning Engineer",
+      "raw_text": "Join our AI team as a Machine Learning Engineer!\n\nPosition: ML Engineer\nLocation: Remote (US)\nExperience: 3+ years in ML development\n\nWhat we're looking for:\n- Strong Python skills\n- Experience with PyTorch or TensorFlow\n- Computer Vision or NLP expertise\n- MLOps experience (Kubernetes, MLflow)\n- Strong CS fundamentals\n\nNice-to-have:\n- Published research\n- Cloud certifications (AWS/GCP)\n- Experience with LLMs\n\nThis is a remote-first position. You'll be working on cutting-edge ML products serving millions of users.",
+      "parsed": {
+        "role_title": "Machine Learning Engineer",
+        "seniority": "mid",
+        "required_skills": ["python", "pytorch", "tensorflow", "computer vision", "nlp", "mlops"],
+        "nice_to_have_skills": ["publications", "aws", "gcp", "llm"],
+        "min_years_experience": 3,
+        "preferred_education": "Master's",
+        "location": "Remote",
+        "work_mode": "remote",
+        "domain": "ML/AI",
+        "responsibilities": ["ML model development", "Production deployment", "Research"],
+        "salary_range": "$160k - $220k"
+      }
+    },
+    {
+      "id": "job_003",
+      "title": "Staff Backend Engineer",
+      "raw_text": "Staff Backend Engineer - Platform Team\n\nWe're building the next generation of cloud infrastructure. Looking for a Staff Engineer to lead our platform team.\n\nRequirements:\n- 8+ years backend development\n- Expert in Go or Java\n- Experience with microservices\n- Strong system design skills\n- Experience leading technical projects\n\nTech Stack:\n- Go, Java\n- Kubernetes, Docker\n- PostgreSQL, Redis\n- AWS, GCP\n\nLocation: Seattle or Austin (Hybrid)\n\nThis is a leadership role where you'll mentor other engineers and drive technical direction.",
+      "parsed": {
+        "role_title": "Staff Backend Engineer",
+        "seniority": "principal",
+        "required_skills": ["go", "java", "microservices", "kubernetes", "docker", "postgresql", "redis"],
+        "nice_to_have_skills": ["aws", "gcp", "system design"],
+        "min_years_experience": 8,
+        "preferred_education": "Bachelor's",
+        "location": "Seattle",
+        "work_mode": "hybrid",
+        "domain": "Cloud Infrastructure",
+        "responsibilities": ["Lead platform team", "Mentor engineers", "Drive technical direction"],
+        "salary_range": "$220k - $300k"
+      }
+    }
+  ]
+}

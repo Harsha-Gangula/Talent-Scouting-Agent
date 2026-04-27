@@ -1,0 +1,1448 @@
+{
+  "candidates": [
+    {
+      "id": "cand_001",
+      "name": "Arjun",
+      "title": "AI Trainer",
+      "location": "Mumbai",
+      "skills": [
+        "Python",
+        "Reinforcement Learning",
+        "Data Annotation",
+        "Fine-tuning"
+      ],
+      "years_experience": 6,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Trainer",
+        "Senior AI Trainer",
+        "Staff AI Trainer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "8 LPA - 14 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Trainer with expertise in Python and Reinforcement Learning. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_002",
+      "name": "Priya",
+      "title": "Agentic AI Developer",
+      "location": "Gurgaon",
+      "skills": [
+        "Python",
+        "LangChain",
+        "Agentic Workflows",
+        "Vector Databases"
+      ],
+      "years_experience": 7,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Agentic AI Developer",
+        "Senior Agentic AI Developer",
+        "Staff Agentic AI Developer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "8 LPA - 16 LPA",
+      "availability": "immediately",
+      "summary": "Professional Agentic AI Developer with expertise in Python and LangChain. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_003",
+      "name": "Vikram",
+      "title": "Synthetic Data Specialist",
+      "location": "Noida",
+      "skills": [
+        "Data Generation",
+        "Simulation",
+        "Statistics",
+        "Python"
+      ],
+      "years_experience": 10,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Synthetic Data Specialist",
+        "Senior Synthetic Data Specialist",
+        "Staff Synthetic Data Specialist"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "14 LPA - 20 LPA",
+      "availability": "2_weeks",
+      "summary": "Professional Synthetic Data Specialist with expertise in Data Generation and Simulation. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_004",
+      "name": "Sneha",
+      "title": "AI Strategist",
+      "location": "Pune",
+      "skills": [
+        "Business Intelligence",
+        "Roadmapping",
+        "AI Integration",
+        "A/B Testing"
+      ],
+      "years_experience": 7,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Strategist",
+        "Senior AI Strategist",
+        "Staff AI Strategist"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "13 LPA - 22 LPA",
+      "availability": "1_month",
+      "summary": "Professional AI Strategist with expertise in Business Intelligence and Roadmapping. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_005",
+      "name": "Rahul",
+      "title": "Synthetic Data Specialist",
+      "location": "Hyderabad",
+      "skills": [
+        "Data Generation",
+        "Simulation",
+        "Statistics",
+        "Python"
+      ],
+      "years_experience": 9,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Synthetic Data Specialist",
+        "Senior Synthetic Data Specialist",
+        "Staff Synthetic Data Specialist"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "17 LPA - 24 LPA",
+      "availability": "1_month",
+      "summary": "Professional Synthetic Data Specialist with expertise in Data Generation and Simulation. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_006",
+      "name": "Ananya",
+      "title": "Applied AI Researcher",
+      "location": "Pune",
+      "skills": [
+        "NLP",
+        "Computer Vision",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "years_experience": 8,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Applied AI Researcher",
+        "Senior Applied AI Researcher",
+        "Staff Applied AI Researcher"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "11 LPA - 21 LPA",
+      "availability": "immediately",
+      "summary": "Professional Applied AI Researcher with expertise in NLP and Computer Vision. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_007",
+      "name": "Rohan",
+      "title": "Applied AI Researcher",
+      "location": "Mumbai",
+      "skills": [
+        "NLP",
+        "Computer Vision",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "years_experience": 10,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Applied AI Researcher",
+        "Senior Applied AI Researcher",
+        "Staff Applied AI Researcher"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "16 LPA - 25 LPA",
+      "availability": "immediately",
+      "summary": "Professional Applied AI Researcher with expertise in NLP and Computer Vision. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_008",
+      "name": "Meera",
+      "title": "AI Governance Analyst",
+      "location": "Delhi",
+      "skills": [
+        "Policy Research",
+        "Ethics",
+        "Compliance",
+        "Risk Management"
+      ],
+      "years_experience": 12,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Governance Analyst",
+        "Senior AI Governance Analyst",
+        "Staff AI Governance Analyst"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "12 LPA - 21 LPA",
+      "availability": "1_month",
+      "summary": "Professional AI Governance Analyst with expertise in Policy Research and Ethics. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_009",
+      "name": "Karan",
+      "title": "Conversational AI Designer",
+      "location": "Bengaluru",
+      "skills": [
+        "UX",
+        "LLM Prompting",
+        "Conversation Flow",
+        "Design Tools"
+      ],
+      "years_experience": 2,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Conversational AI Designer",
+        "Senior Conversational AI Designer",
+        "Staff Conversational AI Designer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "14 LPA - 19 LPA",
+      "availability": "immediately",
+      "summary": "Professional Conversational AI Designer with expertise in UX and LLM Prompting. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_010",
+      "name": "Ishita",
+      "title": "AI Tester",
+      "location": "Noida",
+      "skills": [
+        "Quality Assurance",
+        "Bias Testing",
+        "Prompt Evaluation",
+        "Unit Testing"
+      ],
+      "years_experience": 5,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Tester",
+        "Senior AI Tester",
+        "Staff AI Tester"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "12 LPA - 22 LPA",
+      "availability": "1_month",
+      "summary": "Professional AI Tester with expertise in Quality Assurance and Bias Testing. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_011",
+      "name": "Aditya",
+      "title": "Conversational AI Designer",
+      "location": "Mumbai",
+      "skills": [
+        "UX",
+        "LLM Prompting",
+        "Conversation Flow",
+        "Design Tools"
+      ],
+      "years_experience": 4,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Conversational AI Designer",
+        "Senior Conversational AI Designer",
+        "Staff Conversational AI Designer"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "13 LPA - 18 LPA",
+      "availability": "1_month",
+      "summary": "Professional Conversational AI Designer with expertise in UX and LLM Prompting. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_012",
+      "name": "Riya",
+      "title": "AI Governance Analyst",
+      "location": "Mumbai",
+      "skills": [
+        "Policy Research",
+        "Ethics",
+        "Compliance",
+        "Risk Management"
+      ],
+      "years_experience": 1,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Governance Analyst",
+        "Senior AI Governance Analyst",
+        "Staff AI Governance Analyst"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "20 LPA - 25 LPA",
+      "availability": "1_month",
+      "summary": "Professional AI Governance Analyst with expertise in Policy Research and Ethics. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_013",
+      "name": "Varun",
+      "title": "Synthetic Data Specialist",
+      "location": "Pune",
+      "skills": [
+        "Data Generation",
+        "Simulation",
+        "Statistics",
+        "Python"
+      ],
+      "years_experience": 1,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Synthetic Data Specialist",
+        "Senior Synthetic Data Specialist",
+        "Staff Synthetic Data Specialist"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "11 LPA - 15 LPA",
+      "availability": "immediately",
+      "summary": "Professional Synthetic Data Specialist with expertise in Data Generation and Simulation. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_014",
+      "name": "Diya",
+      "title": "Applied AI Researcher",
+      "location": "Hyderabad",
+      "skills": [
+        "NLP",
+        "Computer Vision",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "years_experience": 2,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Applied AI Researcher",
+        "Senior Applied AI Researcher",
+        "Staff Applied AI Researcher"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "14 LPA - 21 LPA",
+      "availability": "1_month",
+      "summary": "Professional Applied AI Researcher with expertise in NLP and Computer Vision. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_015",
+      "name": "Siddharth",
+      "title": "AI Governance Analyst",
+      "location": "Chennai",
+      "skills": [
+        "Policy Research",
+        "Ethics",
+        "Compliance",
+        "Risk Management"
+      ],
+      "years_experience": 2,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Governance Analyst",
+        "Senior AI Governance Analyst",
+        "Staff AI Governance Analyst"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "8 LPA - 13 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Governance Analyst with expertise in Policy Research and Ethics. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_016",
+      "name": "Aarohi",
+      "title": "Conversational AI Designer",
+      "location": "Pune",
+      "skills": [
+        "UX",
+        "LLM Prompting",
+        "Conversation Flow",
+        "Design Tools"
+      ],
+      "years_experience": 9,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Conversational AI Designer",
+        "Senior Conversational AI Designer",
+        "Staff Conversational AI Designer"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "8 LPA - 17 LPA",
+      "availability": "1_month",
+      "summary": "Professional Conversational AI Designer with expertise in UX and LLM Prompting. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_017",
+      "name": "Abhishek",
+      "title": "AI Governance Analyst",
+      "location": "Hyderabad",
+      "skills": [
+        "Policy Research",
+        "Ethics",
+        "Compliance",
+        "Risk Management"
+      ],
+      "years_experience": 2,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Governance Analyst",
+        "Senior AI Governance Analyst",
+        "Staff AI Governance Analyst"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "12 LPA - 21 LPA",
+      "availability": "2_weeks",
+      "summary": "Professional AI Governance Analyst with expertise in Policy Research and Ethics. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_018",
+      "name": "Anjali",
+      "title": "AI Governance Analyst",
+      "location": "Hyderabad",
+      "skills": [
+        "Policy Research",
+        "Ethics",
+        "Compliance",
+        "Risk Management"
+      ],
+      "years_experience": 7,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Governance Analyst",
+        "Senior AI Governance Analyst",
+        "Staff AI Governance Analyst"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "16 LPA - 23 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Governance Analyst with expertise in Policy Research and Ethics. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_019",
+      "name": "Sameer",
+      "title": "AI Tester",
+      "location": "Gurgaon",
+      "skills": [
+        "Quality Assurance",
+        "Bias Testing",
+        "Prompt Evaluation",
+        "Unit Testing"
+      ],
+      "years_experience": 3,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Tester",
+        "Senior AI Tester",
+        "Staff AI Tester"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "11 LPA - 15 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Tester with expertise in Quality Assurance and Bias Testing. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_020",
+      "name": "Tanvi",
+      "title": "Synthetic Data Specialist",
+      "location": "Hyderabad",
+      "skills": [
+        "Data Generation",
+        "Simulation",
+        "Statistics",
+        "Python"
+      ],
+      "years_experience": 5,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Synthetic Data Specialist",
+        "Senior Synthetic Data Specialist",
+        "Staff Synthetic Data Specialist"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "15 LPA - 19 LPA",
+      "availability": "immediately",
+      "summary": "Professional Synthetic Data Specialist with expertise in Data Generation and Simulation. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_021",
+      "name": "Amit",
+      "title": "Conversational AI Designer",
+      "location": "Pune",
+      "skills": [
+        "UX",
+        "LLM Prompting",
+        "Conversation Flow",
+        "Design Tools"
+      ],
+      "years_experience": 2,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Conversational AI Designer",
+        "Senior Conversational AI Designer",
+        "Staff Conversational AI Designer"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "14 LPA - 22 LPA",
+      "availability": "2_weeks",
+      "summary": "Professional Conversational AI Designer with expertise in UX and LLM Prompting. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_022",
+      "name": "Kavya",
+      "title": "AI Governance Analyst",
+      "location": "Pune",
+      "skills": [
+        "Policy Research",
+        "Ethics",
+        "Compliance",
+        "Risk Management"
+      ],
+      "years_experience": 11,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Governance Analyst",
+        "Senior AI Governance Analyst",
+        "Staff AI Governance Analyst"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "13 LPA - 18 LPA",
+      "availability": "1_month",
+      "summary": "Professional AI Governance Analyst with expertise in Policy Research and Ethics. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_023",
+      "name": "Sanjay",
+      "title": "AI Strategist",
+      "location": "Noida",
+      "skills": [
+        "Business Intelligence",
+        "Roadmapping",
+        "AI Integration",
+        "A/B Testing"
+      ],
+      "years_experience": 12,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Strategist",
+        "Senior AI Strategist",
+        "Staff AI Strategist"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "20 LPA - 30 LPA",
+      "availability": "2_weeks",
+      "summary": "Professional AI Strategist with expertise in Business Intelligence and Roadmapping. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_024",
+      "name": "Vidya",
+      "title": "Applied AI Researcher",
+      "location": "Mumbai",
+      "skills": [
+        "NLP",
+        "Computer Vision",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "years_experience": 12,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Applied AI Researcher",
+        "Senior Applied AI Researcher",
+        "Staff Applied AI Researcher"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "8 LPA - 16 LPA",
+      "availability": "immediately",
+      "summary": "Professional Applied AI Researcher with expertise in NLP and Computer Vision. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_025",
+      "name": "Manish",
+      "title": "Applied AI Researcher",
+      "location": "Gurgaon",
+      "skills": [
+        "NLP",
+        "Computer Vision",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "years_experience": 10,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Applied AI Researcher",
+        "Senior Applied AI Researcher",
+        "Staff Applied AI Researcher"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "14 LPA - 19 LPA",
+      "availability": "1_month",
+      "summary": "Professional Applied AI Researcher with expertise in NLP and Computer Vision. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_026",
+      "name": "Sunita",
+      "title": "Agentic AI Developer",
+      "location": "Gurgaon",
+      "skills": [
+        "Python",
+        "LangChain",
+        "Agentic Workflows",
+        "Vector Databases"
+      ],
+      "years_experience": 1,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Agentic AI Developer",
+        "Senior Agentic AI Developer",
+        "Staff Agentic AI Developer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "10 LPA - 17 LPA",
+      "availability": "immediately",
+      "summary": "Professional Agentic AI Developer with expertise in Python and LangChain. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_027",
+      "name": "Deepak",
+      "title": "Agentic AI Developer",
+      "location": "Pune",
+      "skills": [
+        "Python",
+        "LangChain",
+        "Agentic Workflows",
+        "Vector Databases"
+      ],
+      "years_experience": 3,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Agentic AI Developer",
+        "Senior Agentic AI Developer",
+        "Staff Agentic AI Developer"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "12 LPA - 17 LPA",
+      "availability": "2_weeks",
+      "summary": "Professional Agentic AI Developer with expertise in Python and LangChain. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_028",
+      "name": "Asha",
+      "title": "Synthetic Data Specialist",
+      "location": "Hyderabad",
+      "skills": [
+        "Data Generation",
+        "Simulation",
+        "Statistics",
+        "Python"
+      ],
+      "years_experience": 10,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Synthetic Data Specialist",
+        "Senior Synthetic Data Specialist",
+        "Staff Synthetic Data Specialist"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "13 LPA - 17 LPA",
+      "availability": "immediately",
+      "summary": "Professional Synthetic Data Specialist with expertise in Data Generation and Simulation. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_029",
+      "name": "Vijay",
+      "title": "MLOps Engineer",
+      "location": "Chennai",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "ML Pipelines"
+      ],
+      "years_experience": 5,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "MLOps Engineer",
+        "Senior MLOps Engineer",
+        "Staff MLOps Engineer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "11 LPA - 15 LPA",
+      "availability": "1_month",
+      "summary": "Professional MLOps Engineer with expertise in Docker and Kubernetes. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_030",
+      "name": "Preeti",
+      "title": "AI Tester",
+      "location": "Mumbai",
+      "skills": [
+        "Quality Assurance",
+        "Bias Testing",
+        "Prompt Evaluation",
+        "Unit Testing"
+      ],
+      "years_experience": 6,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Tester",
+        "Senior AI Tester",
+        "Staff AI Tester"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "18 LPA - 27 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Tester with expertise in Quality Assurance and Bias Testing. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_031",
+      "name": "Sunil",
+      "title": "AI Strategist",
+      "location": "Noida",
+      "skills": [
+        "Business Intelligence",
+        "Roadmapping",
+        "AI Integration",
+        "A/B Testing"
+      ],
+      "years_experience": 7,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Strategist",
+        "Senior AI Strategist",
+        "Staff AI Strategist"
+      ],
+      "work_preference": "remote",
+      "salary_expectation": "19 LPA - 24 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Strategist with expertise in Business Intelligence and Roadmapping. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_032",
+      "name": "Sonia",
+      "title": "Applied AI Researcher",
+      "location": "Delhi",
+      "skills": [
+        "NLP",
+        "Computer Vision",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "years_experience": 8,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Applied AI Researcher",
+        "Senior Applied AI Researcher",
+        "Staff Applied AI Researcher"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "15 LPA - 20 LPA",
+      "availability": "immediately",
+      "summary": "Professional Applied AI Researcher with expertise in NLP and Computer Vision. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_033",
+      "name": "Rajesh",
+      "title": "RAG Engineer",
+      "location": "Pune",
+      "skills": [
+        "Vector Embeddings",
+        "Retrieval Systems",
+        "LLM Fine-tuning",
+        "Database Optimization"
+      ],
+      "years_experience": 5,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "RAG Engineer",
+        "Senior RAG Engineer",
+        "Staff RAG Engineer"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "13 LPA - 21 LPA",
+      "availability": "1_month",
+      "summary": "Professional RAG Engineer with expertise in Vector Embeddings and Retrieval Systems. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_034",
+      "name": "Pooja",
+      "title": "Conversational AI Designer",
+      "location": "Hyderabad",
+      "skills": [
+        "UX",
+        "LLM Prompting",
+        "Conversation Flow",
+        "Design Tools"
+      ],
+      "years_experience": 3,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Conversational AI Designer",
+        "Senior Conversational AI Designer",
+        "Staff Conversational AI Designer"
+      ],
+      "work_preference": "hybrid",
+      "salary_expectation": "14 LPA - 22 LPA",
+      "availability": "1_month",
+      "summary": "Professional Conversational AI Designer with expertise in UX and LLM Prompting. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_035",
+      "name": "Vikash",
+      "title": "Conversational AI Designer",
+      "location": "Gurgaon",
+      "skills": [
+        "UX",
+        "LLM Prompting",
+        "Conversation Flow",
+        "Design Tools"
+      ],
+      "years_experience": 6,
+      "education": "B.Tech Computer Science",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "Conversational AI Designer",
+        "Senior Conversational AI Designer",
+        "Staff Conversational AI Designer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "17 LPA - 25 LPA",
+      "availability": "immediately",
+      "summary": "Professional Conversational AI Designer with expertise in UX and LLM Prompting. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_036",
+      "name": "Anu",
+      "title": "AI Trainer",
+      "location": "Noida",
+      "skills": [
+        "Python",
+        "Reinforcement Learning",
+        "Data Annotation",
+        "Fine-tuning"
+      ],
+      "years_experience": 4,
+      "education": "Master of Technology",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "AI Trainer",
+        "Senior AI Trainer",
+        "Staff AI Trainer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "20 LPA - 30 LPA",
+      "availability": "immediately",
+      "summary": "Professional AI Trainer with expertise in Python and Reinforcement Learning. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_037",
+      "name": "Gaurav",
+      "title": "RAG Engineer",
+      "location": "Mumbai",
+      "skills": [
+        "Vector Embeddings",
+        "Retrieval Systems",
+        "LLM Fine-tuning",
+        "Database Optimization"
+      ],
+      "years_experience": 5,
+      "education": "Master of Technology",
+      "current_company": "TechInnovate",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "RAG Engineer",
+        "Senior RAG Engineer",
+        "Staff RAG Engineer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "12 LPA - 18 LPA",
+      "availability": "2_weeks",
+      "summary": "Professional RAG Engineer with expertise in Vector Embeddings and Retrieval Systems. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    },
+    {
+      "id": "cand_038",
+      "name": "Nisha",
+      "title": "RAG Engineer",
+      "location": "Pune",
+      "skills": [
+        "Vector Embeddings",
+        "Retrieval Systems",
+        "LLM Fine-tuning",
+        "Database Optimization"
+      ],
+      "years_experience": 2,
+      "education": "B.Tech Computer Science",
+      "current_company": "AI Labs India",
+      "industry_experience": [
+        "AI & ML",
+        "Cloud Computing"
+      ],
+      "career_interests": [
+        "Generative AI",
+        "Agentic Systems",
+        "Scaling AI"
+      ],
+      "preferred_roles": [
+        "RAG Engineer",
+        "Senior RAG Engineer",
+        "Staff RAG Engineer"
+      ],
+      "work_preference": "onsite",
+      "salary_expectation": "18 LPA - 23 LPA",
+      "availability": "immediately",
+      "summary": "Professional RAG Engineer with expertise in Vector Embeddings and Retrieval Systems. Passionate about solving complex AI challenges.",
+      "likely_interest_signals": [
+        "Startup culture",
+        "Building from scratch",
+        "AI Innovation"
+      ]
+    }
+  ]
+}
